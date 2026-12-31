@@ -277,7 +277,7 @@ export function InvitationRenderer({ invitation, isPreview = false }: Props) {
     }
   };
 
-  const cardStyle: React.CSSProperties = {
+  const cardStyle = {
     backgroundColor: config.effects.liquidGlass ? `${config.colors.surface}99` : `${config.colors.surface}dd`,
     borderColor: `${config.colors.primary}55`,
     backdropFilter: config.effects.liquidGlass ? "blur(20px) saturate(160%)" : "blur(10px)",
